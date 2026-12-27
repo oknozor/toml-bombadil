@@ -1,4 +1,4 @@
-FROM rust:1.86 as builder
+FROM rust:1.87 as builder
 LABEL Maintainer="Paul Delafosse <paul.delafosse@protonmail.com>"
 
 WORKDIR /usr/src/bombadil
